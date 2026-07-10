@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://www.meduniwien.ac.at/">
-    <img width="300" src="Meduni-wien.svg.webp" alt="Medizinische Universität Wien">
+    <img width="300" src="Meduni-wien.webp" alt="Medizinische Universität Wien">
   </a>
 </div>
 
