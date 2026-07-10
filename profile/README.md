@@ -1,10 +1,10 @@
 <div align="center">
   <a href="https://www.meduniwien.ac.at/">
-    <img width="300" src="Meduni-wien.webp" alt="Medizinische Universität Wien">
+    <img width="300" src="Meduni-wien.svg" alt="Medical University of Vienna">
   </a>
 </div>
 
-<h1 align="center">Medizinische Universität Wien</h1>
+<h1 align="center">Medical University of Vienna</h1>
 
 <p align="center">
   <strong>Medical University of Vienna (MedUni Vienna) is one of the longest-established medical education and research facilities in Europe.</strong>
